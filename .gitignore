@@ -1,2 +1,4 @@
 data/*.csv
 .venv/
+models/model.pkl
+mlflow.db
