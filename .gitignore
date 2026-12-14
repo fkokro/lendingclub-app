@@ -1,4 +1,6 @@
 data/*.csv
 .venv/
-models/model.pkl
+models/
 mlflow.db
+mlruns/
+__pycache__/
